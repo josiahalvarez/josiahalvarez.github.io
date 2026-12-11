@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="css/styles.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Search - josiahálvarez</title>
+</head>
+
+<body>
+<header class="header">
+  <a href="index.html"><h1>josiahálvarez</h1></a>
+</header>
+
+<div class="grid-layout">
+	<nav class="sidebar">
+		<a href="index.html">Home</a>
+		<a href="links.html">Links</a>
+		<a href="shortcuts.html">Shortcuts</a>
+		<a href="architecture_file_system.html">File System</a>
+		<a href="writing.html">Writing</a>
+		<a href="search.html" aria-current="page">Search</a>
+		<a href="about.html">About</a>
+		<a href="work.html">Work</a>
+	</nav>
+
+	<main class="content">
+		<h2>Search the site</h2>
+		<form id="site-search" role="search">
+			<label for="search-query">Search writings and pages</label>
+			<div class="search-controls">
+				<input id="search-query" name="q" type="search" autocomplete="off" required>
+				<button type="submit">Search</button>
+			</div>
+		</form>
+		<p id="search-status" aria-live="polite"></p>
+		<ol id="search-results"></ol>
+	</main>
+</div>
+<script src="js/search.js" defer></script>
+</body>
+</html>

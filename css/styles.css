@@ -247,6 +247,48 @@ ul a::after {
 ul a:hover::after {
   width: 100%;
 }
+
+#site-search {
+  margin: 0 1rem 1rem;
+}
+
+#site-search label {
+  display: block;
+  margin-bottom: .5rem;
+}
+
+.search-controls {
+  display: flex;
+  gap: .5rem;
+}
+
+.search-controls input {
+  flex: 1;
+  min-width: 0;
+  padding: .5rem;
+}
+
+.search-controls button {
+  padding: .5rem .75rem;
+}
+
+#search-status {
+  min-height: 1.5em;
+}
+
+#search-results li {
+  margin-bottom: 1rem;
+}
+
+#search-results a {
+  color: darkgreen;
+  font-weight: bold;
+}
+
+#search-results p {
+  margin: .25rem 0 0;
+}
+
 /* --- Mobile Overrides --- */
 @media (max-width: 2000px) {
   .grid-layout {
